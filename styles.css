@@ -172,14 +172,11 @@ textarea::placeholder {
     font-family: Consolas, "Courier New", monospace;
     font-size: 0.98rem;
     line-height: 1.75;
-
+    display: block;
     overflow-y: auto;
     overflow-wrap: anywhere;
     white-space: pre-wrap;
-
     text-align: left;
-
-    display: block;
 }
 
 .result-box.has-result {
@@ -188,38 +185,11 @@ textarea::placeholder {
 
 .placeholder {
     display: block;
+    width: 100%;
     color: var(--placeholder);
     font-family: Arial, Helvetica, sans-serif;
     font-style: italic;
-    margin-top: 0;
-}
-
-.result-actions {
-    min-height: 49px;
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 10px 18px;
-    border-top: 1px solid var(--border);
-    background: var(--surface-soft);
-}
-
-.result-actions .character-count {
-    margin-right: auto;
-}
-
-.text-button {
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--primary);
-    font-size: 0.78rem;
-    font-weight: 700;
-}
-
-.text-button:hover {
-    color: var(--primary-dark);
-    text-decoration: underline;
+    text-align: left;
 }
 
 .control-panel {
