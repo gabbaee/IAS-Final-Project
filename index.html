@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page">
+        <section class="app">
+            <header class="app-header">
+                <h1>Final Project</h1>
+                <p class="subtitle">Design and Implementation of a Cryptographic Algorithm</p>
+            </header>
+
+            <section class="workspace">
+                <div class="text-panel">
+                    <div class="panel-header">
+                        <span class="panel-label">Input</span>
+                        <h2>Plaintext or Ciphertext</h2>
+                    </div>
+
+                    <textarea id="inputText" placeholder="Enter your text here" spellcheck="false"></textarea>
+
+                    <div class="character-count">
+                        <span id="inputCount">0</span> characters
+                    </div>
+                </div>
+
+                <div class="control-panel">
+                    <div class="mode-switch">
+                        <button type="button" class="mode-button active" id="encryptMode">Encrypt</button>
+
+                        <button type="button" class="mode-button" id="decryptMode">Decrypt</button>
+                    </div>
+
+                    <div class="control-content">
+                        <div class="control-heading">
+                            <span class="control-label">Algorithm</span>
+                            <h2>Caesar Cipher</h2>
+                        </div>
+
+                        <div class="shift-section">
+                            <label for="shiftNumber">Shift Amount</label>
+
+                            <div class="shift-value">
+                                <button type="button" class="shift-button" id="decreaseShift" aria-label="Decrease shift">−</button>
+
+                                <input type="number" id="shiftNumber" min="1" max="25" value="3" readonly>
+
+                                <button type="button" class="shift-button" id="increaseShift" aria-label="Increase shift">+</button>
+                            </div>
+                        </div>
+
+                        <button type="button" class="process-button" id="processBtn">Encrypt Text</button>
+
+                        <button type="button" class="clear-button" id="clearBtn">Clear All</button>
+                    </div>
+                </div>
+
+                <div class="text-panel result-panel">
+                    <div class="panel-header">
+                        <span class="panel-label">Output</span>
+                        <h2 id="resultTitle">Ciphertext</h2>
+                    </div>
+
+                    <div class="result-box" id="resultDisplay" role="status">
+                        <span class="placeholder">Your encrypted text will appear here</span>
+                    </div>
+
+                    <div class="result-actions">
+                        <span class="character-count">
+                            <span id="resultCount">0</span> characters
+                        </span>
+
+                        <button type="button" class="text-button" id="useResultBtn">Use as Input</button>
+
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
